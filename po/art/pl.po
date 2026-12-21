@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://codeberg.org/alxd/storyseedlibrary/issues\n"
 "POT-Creation-Date: 2026-11-15 08:51+0100\n"
-"PO-Revision-Date: 2026-11-09 18:27+0000\n"
+"PO-Revision-Date: 2026-12-22 18:40+0000\n"
 "Last-Translator: glooriann <glooriann@noreply.codeberg.org>\n"
 "Language-Team: Polish <https://translate.codeberg.org/projects/story-seed-library/art/pl/>\n"
 "Language: pl\n"
@@ -16,41 +16,39 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. type: Yaml Front Matter Hash Value: alt
 #: content/art/artbyaddae/cattails-in-hurricane-season/index.en.md
 #, no-wrap
 msgid "Two Black foragers stand chest-deep in a sunlit marsh under a bank of dark rain clouds. One, in green overalls, reads an illustrated cattail identification zine; the other, with bright magenta locs and a red tank top, points off toward the reeds. Cattails, pickerelweed and gourds crowd around them, and a canvasback duck floats in the dark red water in the foreground."
-msgstr ""
+msgstr "Dwuosobowy zespół zbieracki znajduje się w nasłonecznionym bagnie pod masą ciemnych, deszczowych chmur. Postać w zielonych ogrodniczkach czyta ilustrowany atlas pałek wodnych; Ta druga, z jasnymi lokami koloru magenta i czerwonym topem, wskazuje palcem na szuwary. Otaczają ich pałki, rozpławy i tykwy, a kaczka, głowienka czarnodzioba, unosi się na ciemnej czerwonej wodzie na przodzie."
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/art/artbyaddae/cattails-in-hurricane-season/index.en.md
 #, no-wrap
 msgid "Cattails in Hurricane season"
-msgstr ""
+msgstr "Pałki wodne w sezonie huraganów"
 
 #. type: Plain text
 #: content/art/artbyaddae/cattails-in-hurricane-season/index.en.md
 msgid "It is the Early to mid summer in Southeastern Virginia during hurricane season. In order to prepare, members of the community would forage for edible and medicinal plants ready to harvest. They would split off into groups of two or three based on whatever edible plant they were supposed to find. Each person carries a zine that helps with Identifying the plants they are looking for."
-msgstr ""
+msgstr "Jest wczesne lub środkowe lato w południowo-wschodniej Wirginii podczas sezonu huraganowego. W ramach przygotowań członkowie społeczności wyruszają na poszukiwania roślin jadalnych i leczniczych, nadających się do zebrania. Dzielą się na dwu- lub trzyosobowe grupy, w zależności od tego, jakie rośliny mają odnaleźć. Każda osoba ma przy sobie atlas pomagający w identyfikacji roślin, których szukają."
 
 #. type: Plain text
 #: content/art/artbyaddae/cattails-in-hurricane-season/index.en.md
 msgid "In this scene, these two are looking for cattails."
-msgstr ""
+msgstr "W tej scenie owa dwójka szuka pałek wodnych."
 
 #. type: Plain text
 #: content/art/artbyaddae/cattails-in-hurricane-season/index.en.md
-#, fuzzy
-#| msgid "Other notes/elements included:"
 msgid "Plants included:"
-msgstr "Other notes/elements included:"
+msgstr "Uwzględnione rośliny:"
 
 #. type: Plain text
 #: content/art/artbyaddae/cattails-in-hurricane-season/index.en.md
 msgid "Oaks, Pines, and sycamores in the background as well as cattails and pickerelweed."
-msgstr ""
+msgstr "Dęby, sosny i sykomory w tle, a także pałki wodne oraz żabieńce."
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/art/astral-requin/solar-ascension/index.en.md
