@@ -50,7 +50,11 @@
       <a href="{{ .url }}" target="_blank" rel="noopener noreferrer"
         class="inline-flex items-center gap-2 rounded-md bg-primary-600 px-3 py-1 text-sm font-semibold text-neutral-50 hover:bg-primary-500 dark:bg-primary-800 dark:hover:bg-primary-700">
         <span class="inline-block align-text-bottom">{{ partial "icon.html" .key }}</span>
-        {{ i18n "donate.support_on" (dict "Platform" $name) }}
+        {{ if eq .key "shop" }}
+          {{ i18n "donate.visit_shop" }}
+        {{ else }}
+          {{ i18n "donate.support_on" (dict "Platform" $name) }}
+        {{ end }}
       </a>
       {{ end }}
     </div>

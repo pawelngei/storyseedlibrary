@@ -1,2 +1,3 @@
 donate:
   support_on: "Support on {{ .Platform }}"
+  visit_shop: "Visit the shop"

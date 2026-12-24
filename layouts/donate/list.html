@@ -1,8 +1,8 @@
 {{ define "main" }}
 {{/* /donate/: authors with at least one art piece AND at least one donation
-     link in params.social. Art is counted on the default-language site,
+     (or own-shop) link in params.social. Art is counted on the default-language site,
      because translated art pages only exist once they are >=80% translated. */}}
-{{ $donationKeys := slice "patreon" "ko-fi" "liberapay" "buymeacoffee" "paypal" }}
+{{ $donationKeys := slice "patreon" "ko-fi" "liberapay" "buymeacoffee" "paypal" "shop" }}
 
 {{ $counts := dict }}
 {{ range where .Sites.Default.RegularPages "Section" "art" }}
