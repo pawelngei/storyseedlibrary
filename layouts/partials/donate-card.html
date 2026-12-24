@@ -1,0 +1,67 @@
+{{/* One author card on /donate/. Input: dict "title" "page" "bio" "link"
+     "count" "donations" (slice of dict "key" "url"), built by layouts/donate/list.html.
+     Image resolution mirrors themes/blowfish/layouts/partials/term-link/card.html,
+     but the card is a <div> because it holds several links. */}}
+{{ $page := .page }}
+{{ $link := .link }}
+{{ $platforms := dict
+  "patreon" "Patreon"
+  "ko-fi" "Ko-fi"
+  "liberapay" "Liberapay"
+  "buymeacoffee" "Buy Me a Coffee"
+  "paypal" "PayPal" }}
+{{ $disableImageOptimization := site.Params.disableImageOptimization | default false }}
+{{ $alt := partial "utils/image-alt.html" (dict "page" $page) }}
+
+{{- $images := $page.Resources.ByType "image" -}}
+{{- $featured := $images.GetMatch "*feature*" -}}
+{{- if not $featured }}{{ $featured = $images.GetMatch "{*cover*,*thumbnail*}" }}{{ end -}}
+{{- if not $featured -}}
+  {{ $featured = partial "utils/resolve-cross-bundle-image.html" (dict "page" $page "pattern" "*feature*") }}
+{{- end -}}
+{{ $imageURL := "" }}
+{{- with $featured -}}
+  {{- if $disableImageOptimization }}{{ $imageURL = .RelPermalink }}{{ else }}{{ $imageURL = (.Resize "600x").RelPermalink }}{{ end -}}
+{{- else -}}
+  {{- with $page.Params.images }}{{ $imageURL = index . 0 | relURL }}{{ end -}}
+{{- end -}}
+
+<div class="relative min-w-full h-full flex flex-col border border-neutral-200 dark:border-neutral-700 border-2 rounded overflow-hidden shadow-2xl">
+  <a href="{{ $link }}" class="block">
+    {{ with $imageURL }}
+    <div class="w-full thumbnail_card nozoom" role="img" aria-label="{{ $alt }}" style="background-image:url({{ . }});"></div>
+    {{ end }}
+  </a>
+
+  <div class="px-6 pt-4 pb-2 flex-grow">
+    <a href="{{ $link }}"
+      class="font-bold text-xl text-neutral-800 decoration-primary-500 hover:underline hover:underline-offset-2 dark:text-neutral">
+      {{ .title | emojify }}
+    </a>
+    {{ with .bio }}
+    <div class="mt-1 text-sm text-neutral-700 dark:text-neutral-400">{{ . | markdownify | emojify }}</div>
+    {{ end }}
+  </div>
+
+  <div class="pl-6 pr-14 pb-4 mt-auto">
+    <div class="flex flex-wrap gap-2">
+      {{ range .donations }}
+      {{ $name := index $platforms .key | default (.key | title) }}
+      <a href="{{ .url }}" target="_blank" rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 rounded-md bg-primary-600 px-3 py-1 text-sm font-semibold text-neutral-50 hover:bg-primary-500 dark:bg-primary-800 dark:hover:bg-primary-700">
+        <span class="inline-block align-text-bottom">{{ partial "icon.html" .key }}</span>
+        {{ i18n "donate.support_on" (dict "Platform" $name) }}
+      </a>
+      {{ end }}
+    </div>
+  </div>
+
+  {{/* Anchored to the card's corner, as on term-link/card.html (/authors/) */}}
+  <span class="absolute bottom-0 right-0 m-2">
+    <span class="flex">
+      <span class="rounded-md border border-primary-400 px-1 py-[1px] text-xl font-normal text-primary-700 dark:border-primary-600 dark:text-primary-400">
+        {{ .count }}
+      </span>
+    </span>
+  </span>
+</div>

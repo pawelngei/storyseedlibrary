@@ -33,6 +33,13 @@ weight = 40
 
 [[main]]
 parent = "More"
+name = "Support Artists"
+pageRef = "donate"
+identifier = "LD7z6QoSTA"
+weight = 45
+
+[[main]]
+parent = "More"
 name = "Coloring Book"
 pageRef = "tags/coloring-book"
 identifier = "LD7z6Qopcb"

@@ -1,0 +1,2 @@
+donate:
+  support_on: "Support on {{ .Platform }}"

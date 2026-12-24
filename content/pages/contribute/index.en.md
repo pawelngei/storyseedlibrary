@@ -8,6 +8,10 @@ authors:
  - alxd
 ---
 
+## For Donors
+
+Head out to our [donate page](/donate/) to see which artists accept donations!
+
 ## For Artists
 
 Thank you for your interest in contributing to the Library!

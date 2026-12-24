@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: story-seed-library 1.0\n"
 "Report-Msgid-Bugs-To: https://codeberg.org/alxd/storyseedlibrary/issues\n"
-"POT-Creation-Date: 2026-09-09 12:25+0200\n"
+"POT-Creation-Date: 2026-12-24 14:43+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -91,6 +91,23 @@ msgstr ""
 #: content/art/_index.en.md
 #, no-wrap
 msgid "</BR>\n"
+msgstr ""
+
+#. type: Yaml Front Matter Hash Value: description
+#: content/donate/_index.en.md
+#, no-wrap
+msgid "Some of the Library artists accept donations - you can support them and help them paint a better world."
+msgstr ""
+
+#. type: Yaml Front Matter Hash Value: title
+#: content/donate/_index.en.md
+#, no-wrap
+msgid "Support the Artists"
+msgstr ""
+
+#. type: Plain text
+#: content/donate/_index.en.md
+msgid "Every artwork in the Library is shared under a free license, so anyone can use it. If a piece has inspired you, please consider supporting the artist who made it. Below is the list of creators who accept donations, with a link to all their works in the Library."
 msgstr ""
 
 #. type: Yaml Front Matter Hash Value: title
@@ -933,6 +950,17 @@ msgstr ""
 #: content/pages/contribute/index.en.md
 #, no-wrap
 msgid "How to Contribute?"
+msgstr ""
+
+#. type: Title ##
+#: content/pages/contribute/index.en.md
+#, no-wrap
+msgid "For Donors"
+msgstr ""
+
+#. type: Plain text
+#: content/pages/contribute/index.en.md
+msgid "Head out to our [donate page](/donate/) to see which artists accept donations!"
 msgstr ""
 
 #. type: Title ##
