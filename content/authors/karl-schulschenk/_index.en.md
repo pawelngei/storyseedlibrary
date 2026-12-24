@@ -6,6 +6,7 @@ params:
   social:
     - pencil: "https://www.karlschulschenk.com/"
     - instagram: "https://www.instagram.com/karlschulschenk"
+    - shop: "https://www.inprnt.com/gallery/kschulschenk/"
 images:
   - ../../art/karl-schulschenk/postcard-brighter-future/featured.jpg
 ---

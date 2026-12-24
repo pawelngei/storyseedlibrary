@@ -8,6 +8,7 @@ params:
     - instagram: "https://www.instagram.com/seanbodley/"
     - facebook: "https://www.facebook.com/seanbodleytheartist/"
     - artstation: "https://www.artstation.com/seanbodley"
+    - shop: "https://www.inprnt.com/gallery/seanbodley/"
 images:
   - ../../art/sean-bodley/solarpunk-city/featured.jpg
 ---

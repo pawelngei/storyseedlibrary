@@ -8,6 +8,7 @@ params:
     - instagram: "https://www.instagram.com/aerroscape_art/"
     - artstation: "https://www.artstation.com/aerroscape"
     - deviantart: "https://www.deviantart.com/aerroscape"
+    - shop: "https://www.aerroscape.de/prints-shop/"
 images:
   - ../../art/lino-zeddies/aerroscape-berlin/featured.jpg
 ---

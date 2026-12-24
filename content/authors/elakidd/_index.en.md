@@ -5,6 +5,7 @@ params:
   social:
     - carrd: "https://elakidd.carrd.co/"
     - instagram: "https://www.instagram.com/takokidd/"
+    - ko-fi: "https://ko-fi.com/elakidd"
 images:
   - ../../art/elakidd/madame-yu-leading-guangchangwu/featured.jpg
 ---
