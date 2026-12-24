@@ -3,6 +3,8 @@ msgstr ""
 "Project-Id-Version: story-seed-library\n"
 "Report-Msgid-Bugs-To: https://codeberg.org/alxd/storyseedlibrary/issues\n"
 "POT-Creation-Date: 2026-12-24 14:43+0100\n"
+"Language-Team: Ukrainian <https://translate.codeberg.org/projects/story-seed-library/pages/uk/>\n"
+"Language: uk\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
