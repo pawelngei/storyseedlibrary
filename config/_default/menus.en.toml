@@ -119,7 +119,13 @@ identifier = "Wz0vblbVYr"
 weight = 1
 
 [[footer]]
+name = "Donate"
+pageRef = "/donate"
+identifier = "donateFooter"
+weight = 2
+
+[[footer]]
 name = "Contact Us"
 url = "curator@storySeedLibrary.org"
 identifier = "contactUs"
-weight = 2
+weight = 3
