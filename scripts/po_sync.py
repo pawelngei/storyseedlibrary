@@ -32,7 +32,7 @@ CONTENT = ROOT / "content"
 PO_DIR = ROOT / "po"
 CFG_DIR = ROOT / "po4a"
 
-KEEP_THRESHOLD = 80  # % translated below which a translated md is not written
+KEEP_THRESHOLD = 100 # % translated below which a translated md is not written
 
 # Front-matter keys exposed to translators; everything else (tags, authors,
 # aliases, social, dates...) is copied verbatim from the English master.
