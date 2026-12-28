@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://codeberg.org/alxd/storyseedlibrary/issues\n"
 "POT-Creation-Date: 2026-11-15 08:51+0100\n"
-"PO-Revision-Date: 2026-12-22 18:40+0000\n"
+"PO-Revision-Date: 2026-12-28 01:40+0000\n"
 "Last-Translator: glooriann <glooriann@noreply.codeberg.org>\n"
 "Language-Team: Polish <https://translate.codeberg.org/projects/story-seed-library/art/pl/>\n"
 "Language: pl\n"
@@ -5081,17 +5081,17 @@ msgstr ""
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
 #, no-wrap
 msgid "Dożynki - Harvest Festival in Kashubia, Poland"
-msgstr ""
+msgstr "Dożynki – Święto Plonów na Kaszubach, Polska"
 
 #. type: Plain text
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
 msgid "The annual Harvest Festival descends from the centuries-old Polish and Kashubian harvest celebrations, held by the end of summer. It is no longer only a celebration of crops, but a place to strengthen resilience and promote mutual aid. The traditional time of Harvest Festival, the end of summer, is also the driest time of the year, with the biggest wildfire impact, so there is a seed exchange event with many of the seeds being saved and used to regenerate the burnt areas."
-msgstr ""
+msgstr "Coroczne Święto Plonów wywodzi się z wielowiekowych polskich i kaszubskich obchodów żniwnych, odbywających się końcem lata. Jest czymś więcej niż tylko świętowaniem żniw – miejscem umacniania rezyliencji i promowania wzajemnej pomocy. Tradycyjny czas obchodzenia Święta, końcówka lata, jest również najsuchszym czasem w roku, z największym zagrożeniem pożaowym. Dlatego organizuje się wymianę nasion – wiele z nich zostaje zachowanych i służy regeneracji spalonych terenów."
 
 #. type: Plain text
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
 msgid "Farms operate through community-supported partnerships. Residents purchase shares in local farms - sharing both the harvests and the risks of a difficult growing season. If drought or fire destroys crops, members can choose to accept community credits instead of produce, helping farmers to recover. In the illustration, we can see the farmer's booths/stands and people gathered around them."
-msgstr ""
+msgstr "Gospodarstwa działają poprzez spółdzielnie wspierane przez lokalną społeczność. Mieszkańcy nabywają udziały w miejscowych farmach – współdzieląc zarówno plony, jak i ryzyka trudnego okresu wegetacyjnego. Jeśli susza lub pożar zniszczy uprawy, członkowie mogą zaakceptować przyjęcie kredytów społecznościowych zamiast płodów rolnych, co pomaga stanąć rolnikom na nogi. Na ilustracji widać ludzi zebranych wokół rolniczych straganów."
 
 #. type: Plain text
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
