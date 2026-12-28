@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://codeberg.org/alxd/storyseedlibrary/issues\n"
 "POT-Creation-Date: 2026-11-15 08:51+0100\n"
-"PO-Revision-Date: 2026-12-28 01:40+0000\n"
+"PO-Revision-Date: 2026-12-28 16:40+0000\n"
 "Last-Translator: glooriann <glooriann@noreply.codeberg.org>\n"
 "Language-Team: Polish <https://translate.codeberg.org/projects/story-seed-library/art/pl/>\n"
 "Language: pl\n"
@@ -5096,12 +5096,12 @@ msgstr "Gospodarstwa działają poprzez spółdzielnie wspierane przez lokalną 
 #. type: Plain text
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
 msgid "Wildfire prevention has become a major community effort. Instead of relying solely on cleared firebreaks (\"fuel breaks\"), residents have created living resilience corridors (\"fuel break matrix\") throughout the landscape. Wetlands, ponds, community gardens, orchards, and hugelkultur mounds built from decaying wood help retain water, support biodiversity, and slow the spread of fire. It's visible in the surrounding landscape."
-msgstr ""
+msgstr "Zapobieganie pożarom stało się głównym wysiłkiem społeczności. Zamiast polegać jedynie na wykarczowanych pasach przeciwpożarowych („zaporach paliwowych”), mieszkańcy stworzyli żywe korytarze rezyliencji („matryce zapór paliwowych”) w całym krajobrazie. Mokradła, stawy, społeczne ogrody, sady oraz uprawy kopcowe (hugelkultura), tworzone z rozkładającego się drewna, pomagają zatrzymywać wodę, wspierają bioróżnorodność i spowalniają rozprzestrzenianie się ognia. Jest to widoczne w otaczającym krajobrazie."
 
 #. type: Plain text
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
 msgid "The scars of a recent wildfire are still visible during this year's festival. Burned tree trunks stand on the horizon. Partially charred logs are being repurposed into new hugelkultur beds (hugelkultur - a raised garden mound built from buried logs, branches, and organic matter that stores water and slowly releases nutrients as it decomposes)."
-msgstr ""
+msgstr "Podczas tegorocznego festiwalu wciąż zauważalne są ślady niedawnego pożaru. Na horyzoncie jawią się wypalone pnie drzew. Częściowo zwęglone kłody znajdują swoje zastosowanie przy tworzeniu nowych grządek kopcowych (uprawa wałowa lub kopcowa to podwyższona grządka ogrodowa zbudowana z zakopanych kłód, gałęzi i materii organicznej, która zatrzymuje wodę, a w trakcie rozkładu powoli uwalnia składniki odżywcze)."
 
 #. type: Plain text
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
