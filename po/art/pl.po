@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://codeberg.org/alxd/storyseedlibrary/issues\n"
 "POT-Creation-Date: 2026-11-15 08:51+0100\n"
-"PO-Revision-Date: 2026-12-28 16:40+0000\n"
+"PO-Revision-Date: 2026-12-30 00:40+0000\n"
 "Last-Translator: glooriann <glooriann@noreply.codeberg.org>\n"
 "Language-Team: Polish <https://translate.codeberg.org/projects/story-seed-library/art/pl/>\n"
 "Language: pl\n"
@@ -5106,12 +5106,12 @@ msgstr "Podczas tegorocznego festiwalu wciąż zauważalne są ślady niedawnego
 #. type: Plain text
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
 msgid "One of the most recognizable groups present in the festival is the Beaver People Guild. Decades earlier, they began as volunteers working to reverse generations of drainage and forest melioration. By filling abandoned drainage ditches, restoring wetlands, and increasing the land's ability to retain water, they helped bring moisture back into the landscape. What began as a grassroots movement has since become a respected civic institution. The beaver has become a symbol of ecological restoration throughout the region."
-msgstr ""
+msgstr "Jedną z najbardziej znanych grup obecnych na festiwalu jest Gildia Ludzi Bobra. Dekady wcześniej zaczynali jako wolontariusze pracujący nad owdróceniem skutków wielopokoleniowego osuszania i melioracji lasów. Poprzez napełnianie opuszczonych rowów melioracyjnych, odtwarzanie terenów podmokłych i zwiększanie zdolności gruntu do zatrzymywania wody pomogli przywrócić wilgoć w krajobrazie. Ruch, który zaczynał jako oddolny, przekształcił się z czasem w szanowaną instytucję społeczną. Bóbr stał się symbolem ekologicznej odnowy w regionie."
 
 #. type: Plain text
 #: content/art/vizuza/dozynki-harvest-festival-in-kashubia/index.en.md
 msgid "Last but not least, there is music present all throughout the festival, which helps people connect and relieve their hardships.  Many activities and actions during the festival radiate around water, because this element is the \"protagonist\" of this world."
-msgstr ""
+msgstr "Przez cały festiwal towarzyszy ludziom  oczywiście muzyka. Pomaga im ona w nawiązywaniu więzi i przynosi ulgę w trudnych chwilach.  Wiele festiwalowych aktywności i wydarzeń  koncentruje się wokół wody, bo to właśnie ten żywioł jest \"bohaterem\" owego świata."
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/art/xulia-vicente/earth-water-air/index.en.md
