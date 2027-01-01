@@ -26,7 +26,7 @@
   {{- with $page.Params.images }}{{ $imageURL = index . 0 | relURL }}{{ end -}}
 {{- end -}}
 
-<div class="relative min-w-full h-full flex flex-col border border-neutral-200 dark:border-neutral-700 border-2 rounded overflow-hidden shadow-2xl">
+<div class="relative min-w-0 h-full flex flex-col border border-neutral-200 dark:border-neutral-700 border-2 rounded overflow-hidden shadow-2xl">
   <a href="{{ $link }}" class="block">
     {{ with $imageURL }}
     <div class="w-full thumbnail_card nozoom" role="img" aria-label="{{ $alt }}" style="background-image:url({{ . }});"></div>
